@@ -2,6 +2,10 @@
 
 ## GEDCOM to YAML
 
+_The idea has evolved into a new, independent project: [Open Genealogy Format (OGF)](https://github.com/ameros/open-genealogy-format)._
+
+---
+
 ### Why
 [GEDCOM](https://en.wikipedia.org/wiki/GEDCOM) is now the de facto standard for genealogical data. However, beyond its limitations, it is full of shortcuts. Well, its purpose was to exchange genealogical data between software.
 
